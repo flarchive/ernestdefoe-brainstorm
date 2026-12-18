@@ -1,0 +1,40 @@
+// Composer header chip, styled like FoF Polls' "Add poll". Core gives every .ComposerBody-header > li
+// margin-right: -4px, which leaves neighbours touching; the chip sets 15px on both sides of itself.
+.chip(@p) {
+  .ComposerBody-header > .@{p}-ComposerChip-item {
+    margin-inline-end: 15px;
+    vertical-align: middle;
+  }
+
+  // The item before the chip, whoever drew it (the reply's discussion title, another extension's
+  // chip), gets the same 15px. Measured: an item with core's -4px left the chip 4px from it.
+  .ComposerBody-header > li:has(+ .@{p}-ComposerChip-item) {
+    margin-inline-end: 15px;
+  }
+
+  .@{p}-ComposerChip {
+    .focus-ring();
+  }
+
+  html:not(#x-hi) .@{p}-ComposerChip-label {
+    display: inline-flex;
+    align-items: center;
+    gap: 5px;
+    padding: 0.1em 0.5em;
+    border: 1px solid var(--primary-color);
+    border-radius: var(--border-radius);
+    background: var(--body-bg);
+    color: var(--control-color);
+    font-size: 85%;
+    font-weight: 600;
+    text-transform: none;
+    white-space: nowrap;
+
+    &.is-empty {
+      background: transparent;
+      border-style: dotted;
+      border-color: var(--muted-color);
+      color: var(--muted-color);
+    }
+  }
+}

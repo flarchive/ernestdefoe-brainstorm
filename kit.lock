@@ -1,0 +1,5 @@
+version 1.0.0
+8e34d2c3f1ee9f448accf2117af8adab79e6711822ff4040404b6b847ed6a5d4 js/src/common/kit/k.ts
+3c95a334f2cdf360b154d9f82f61d5b7fef9387657060300db3bf08bc2f0c895 js/src/forum/kit/composerChip.tsx
+32265e1db18155fe71e6225e3db3e27cfa4bd79695e05c2a537038feef9bddb1 less/kit/base.less
+20b57c8de434d850bc778126d1b55f2c632344ed001b9b9f5868a3c3a802787a less/kit/chip.less
